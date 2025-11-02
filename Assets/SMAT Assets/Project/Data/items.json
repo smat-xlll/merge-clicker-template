@@ -1,0 +1,46 @@
+{
+    "items": [
+        {
+            "id": "sex",
+            "title": "s",
+            "description": "s",
+            "iconPath": "",
+            "currency": "coins",
+            "category": "min",
+            "basePrice": 13,
+            "quantity": 1,
+            "amountForBuy": 1,
+            "isConsumable": true,
+            "isStackable": false,
+            "isUpgradeable": false
+        },
+        {
+            "id": "se",
+            "title": "as",
+            "description": "ddddddd",
+            "iconPath": "",
+            "currency": "coins",
+            "category": "man",
+            "basePrice": 13,
+            "quantity": 1,
+            "amountForBuy": 1,
+            "isConsumable": false,
+            "isStackable": true,
+            "isUpgradeable": false
+        },
+        {
+            "id": "e9b64e91-4d49-43a7-a0b9-ea53f1f44f3a",
+            "title": "Hello whatsupp",
+            "description": "",
+            "iconPath": "",
+            "currency": "coins",
+            "category": "man",
+            "basePrice": 13,
+            "quantity": 1,
+            "amountForBuy": 1,
+            "isConsumable": true,
+            "isStackable": true,
+            "isUpgradeable": false
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+Чтобы добавить/изменить мобов:
+
+Путь:
+SMAT Assets > Project > Resources > Mobs
+
+Правой кнопкой -> Create -> Game -> Mob
+
+
+
+Добавить/изменить предметы:
+
+Путь:
+SMAT Assets > Project > Resources > Items
+
+Правой кнопкой -> Create -> Game -> ItemsSystem

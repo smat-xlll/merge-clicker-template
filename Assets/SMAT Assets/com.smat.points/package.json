@@ -1,0 +1,25 @@
+﻿{
+  "name": "com.smat.points",
+  "version": "1.0.1",
+  "displayName": "Points System",
+  "description": "Система очков и баланса с API для начисления и списания.",
+  "unity": "2022.3",
+  "author": {
+    "name": "SMAT",
+    "email": "smat.manager@gmail.com"
+  },
+  "license": "Proprietary – see LICENSE.txt",
+  "keywords": [
+    "points",
+    "currency",
+    "reward",
+    "health",
+    "energy",
+    "coins",
+    "shop",
+    "gameplay"
+  ],
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6"
+  }
+}
